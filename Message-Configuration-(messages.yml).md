@@ -1,0 +1,1 @@
+You can customize all messages and message sounds from the messages.yml file.
