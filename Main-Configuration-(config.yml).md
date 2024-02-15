@@ -1,0 +1,1 @@
+The main configuration file is the config.yml file.
