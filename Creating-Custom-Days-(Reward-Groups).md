@@ -44,4 +44,9 @@ You can configure as many reward groups as you want into a single day. The purpo
         message: '&aYou earned an extra Vote Key, thanks for the support!'
         commands:
           - 'cc give p VoteCrate 1 %player%'
+      platinum:
+        permission: 'dr.platinum'
+        message: '&aYou earned annother extra Vote Key, thanks for the support!'
+        commands:
+          - 'cc give p VoteCrate 1 %player%'
 ```
