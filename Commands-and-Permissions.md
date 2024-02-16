@@ -1,0 +1,11 @@
+## Commands
+The current commands you can use in Daily Rewards 2 include:
+* `/Reward` - Opens the reward menu - Requires the `dr.reward` permission.
+* `/AdminReward` - View the admin help menu - Requires the `dr.admin` permission.
+
+## Permissions
+Here are a list of permissions that are offered by the plugin.
+* `dr.reward` - Ability to use the `/reward` command.
+* `dr.admin` - Ability to use the `/adminreward` command.
+* `dr.grace` - If a player has this permission, the configured "streak-grace-time" will be added to their streak expiry timer.
+* Each reward group you add to a day block in the config.yml can have its own permission node. Please keep track of the permission nodes you create in the config so you can give them to players later.
