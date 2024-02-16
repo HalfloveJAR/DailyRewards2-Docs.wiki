@@ -1,5 +1,5 @@
 The main configuration file is the config.yml file.
-`# The length of one day cycle in milliseconds; For example, setting this to 86400000 (24 hours)
+```# The length of one day cycle in milliseconds; For example, setting this to 86400000 (24 hours)
 # means that there will be a new reward available every 24 hours and players will have
 # 24 hours after a reward becomes available to claim it before they lose their streak
 day-length: 86400000
@@ -191,4 +191,4 @@ days:
         permission: ''
         message: ''
         commands:
-          - 'eco give %player% 500'`
+          - 'eco give %player% 500'```
