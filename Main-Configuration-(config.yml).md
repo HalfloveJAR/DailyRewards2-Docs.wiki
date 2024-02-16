@@ -1,1 +1,194 @@
 The main configuration file is the config.yml file.
+`# The length of one day cycle in milliseconds; For example, setting this to 86400000 (24 hours)
+# means that there will be a new reward available every 24 hours and players will have
+# 24 hours after a reward becomes available to claim it before they lose their streak
+day-length: 86400000
+
+# Players with the 'dr.grace' permission will receive extra time (in milliseconds) added to their last chance to claim a reward.
+# For instance, if your day-length is 24 hours, players typically have 24 hours to claim their next reward before their streak resets.
+# If 'streak-grace-time' is set to 12 hours and the player has the permission, they will have a total of 36 hours to claim their next reward.
+streak-grace-time: 43200000
+
+# Setting this to true will automatically open the reward menu when you join the server. Only if you can claim your next reward.
+open-menu-on-join: true
+
+# If mysql is set to false, the plugin will store data locally as an H2 file. When MySQL is enabled, the plugin will use the configured
+# MySQL information below. Using invalid credentials will cause the plugin to disable itself.
+mysql:
+  enabled: false
+  address: 'localhost'
+  database: 'dailyrewards2'
+  username: 'admin'
+  password: 'password'
+
+# What display name colors and item materials should the different states of the GUI items have
+menu:
+  navigation-next:
+    sound: 'ENTITY_BAT_TAKEOFF'
+    volume: 1.0
+    pitch: 2.0
+  navigation-back:
+    sound: 'ENTITY_BAT_TAKEOFF'
+    volume: 1.0
+    pitch: 0.0
+  profile:
+    name: '&6&l%player% Info'
+    lore:
+      - '&f'
+      - '&eTotal Days Claimed: &f%total_days_claimed%'
+      - '&eBest Streak: &f%best_streak%'
+      - '&eCurrent Streak: &f%current_streak%'
+      - '&f'
+      - '&7&lNext reward in %time_remaining%'
+      - '&7Streak expires in %streak_time_remaining%'
+      - '&7'
+  locked:
+    material: 'FURNACE_MINECART'
+    prefix: '&8'
+    add_lore:
+      - '&f'
+      - '&8Locked.'
+  claimed:
+    material: 'MINECART'
+    prefix: '&7'
+    add_lore:
+      - '&f'
+      - '&8Claimed.'
+  available:
+    material: 'TNT_MINECART'
+    prefix: '&a'
+    add_lore:
+      - '&f'
+      - '&2Available'
+      - '&a&lClick to Claim!'
+    sound: 'BLOCK_AMETHYST_BLOCK_PLACE'
+    volume: 1.5
+    pitch: 1.0
+  next:
+    material: 'CHEST_MINECART'
+    prefix: '&e'
+    add_lore:
+      - '&f'
+      - '&eUp next in...'
+      - '&7%time_remaining%'
+
+# "Days", "Windows", or "Cycles"; Configure each day's display information and reward commands
+# Please visit the wiki for help and more information on how to set this up
+days:
+  1:
+    name: '&lDay 1'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+      premium:
+        permission: 'dr.premium'
+        message: '&eYou also earned a premium reward for being VIP'
+        commands:
+          - 'give %player% emerald 1'
+  2:
+    name: '&lDay 2'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+  3:
+    name: '&lDay 3'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+  4:
+    name: '&lDay 4'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+  5:
+    name: '&lDay 5'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+  6:
+    name: '&lDay 6'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+  7:
+    name: '&lDay 7'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'
+  8:
+    name: '&lDay 8'
+    lore:
+      - '&7Basic Rewards'
+      - '&f- $500'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        permission: ''
+        message: ''
+        commands:
+          - 'eco give %player% 500'`
