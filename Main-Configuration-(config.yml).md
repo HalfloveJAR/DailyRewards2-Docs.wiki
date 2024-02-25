@@ -23,6 +23,7 @@ mysql:
 
 # What display name colors and item materials should the different states of the GUI items have
 menu:
+  title: "Daily Rewards"
   navigation-next:
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
