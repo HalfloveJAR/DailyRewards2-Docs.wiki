@@ -21,6 +21,36 @@ You can configure as many reward groups as you want into a single day. The purpo
 ![](https://images.shockbyte.com/knowledgebase/2024-02-15_18-01-33_KHtArEPIPn.gif)
 5. (Optional) Repeat these steps and add more reward groups as seen below.
 ![](https://images.shockbyte.com/knowledgebase/2024-02-15_18-01-59_1ot28RcPym.gif)
+
+## Making a Reward Group Random
+You can make individual reward groups random or non random. If the group is set to random, only one of the reward commands associated with it will be selected and given to the person claiming the reward.
+You can make a reward group random by simply adding `random: true` to it, like so:
+```
+days:
+  1:
+    name: '&lDay 1'
+    lore:
+      - '&7Basic Random Rewards'
+      - '&f- x8 Iron Ingots'
+      - '&f- x1 Diamond'
+      - ''
+      - '&6Premium Rewards'
+      - '&f- x1 Emerald'
+    rewards:
+      default:
+        random: true
+        permission: ''
+        message: ''
+        commands:
+          - 'give %player% minecraft:iron_ingot 8'
+          - 'give %player% minecraft:diamond 1'
+      premium:
+        permission: 'dr.premium'
+        message: '&eYou also earned a premium reward for being VIP'
+        commands:
+          - 'give %player% emerald 1'
+```
+
 ### Example Multi-Reward Group Day
 ```
   1:
