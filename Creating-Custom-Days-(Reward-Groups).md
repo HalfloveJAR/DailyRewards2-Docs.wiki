@@ -50,6 +50,7 @@ days:
         commands:
           - 'give %player% emerald 1'
 ```
+In this example, for Day 1, the default reward group will only select one random reward from the commands. The premium group, however, doesn't have `random: true`, so all the commands in it's list will be distributed.
 
 ### Example Multi-Reward Group Day
 ```
