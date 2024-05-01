@@ -12,6 +12,10 @@ streak-grace-time: 43200000
 # Setting this to true will automatically open the reward menu when you join the server. Only if you can claim your next reward.
 open-menu-on-join: true
 
+# Player's will need the following permission in order for the open-menu-on-join feature to work for them. Setting this to '' means
+# a permission is not required for open-menu-on-join to work.
+open-on-join-permission: ''
+
 # If mysql is set to false, the plugin will store data locally as an H2 file. When MySQL is enabled, the plugin will use the configured
 # MySQL information below. Using invalid credentials will cause the plugin to disable itself.
 mysql:
