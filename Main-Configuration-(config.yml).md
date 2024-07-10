@@ -24,6 +24,7 @@ mysql:
   database: 'dailyrewards2'
   username: 'admin'
   password: 'password'
+  table-name: 'player_data'
 
 # What display name colors and item materials should the different states of the GUI items have
 menu:
