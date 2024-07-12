@@ -25,9 +25,16 @@ already-claimed:
   sound: ENTITY_TURTLE_EGG_CRACK
   volume: 1.0
   pitch: 2.0
-# These messages will are used by the `%DailyRewards2_can_claim_reward%` placeholder.
+# These messages will are used by the `%DailyRewards2_can_claim_reward%` placeholder or the %time_remaining% placeholder for example.
 # The message displays depends on if the player has a reward available or not. 
 placeholder:
+  time_remaining:
+    hour: Hour
+    hours: Hours
+    minute: Minute
+    minutes: Minutes
+    second: Second
+    seconds: Seconds
   reward-unavailable: '&eNext in &f%time_remaining%'
   reward-available: '&a&lReward Available!'
 ```
