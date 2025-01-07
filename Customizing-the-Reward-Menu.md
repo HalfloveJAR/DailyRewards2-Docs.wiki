@@ -2,7 +2,7 @@
 It is typically an annoying task to configure a plugin's GUI using a raw configuration file, so I created an entirely in-game configuration for the reward menu. After configuring your reward menu in-game, confirming your changes will instantly apply the changes to the /reward menu for all users. 
 
 ### Restoring the Reward Menu to Default Settings
-All values the /reward menu uses to generate the in-game GUI is stored in the `DailyRewards2/menu-data.yml` file. I highly recommend you do not modify this file manually as it is very easy to break. That being said, if you do break the `menu-data.yml` file or you simply wish to reset the menu to it's default settings, you can delete the `DailyRewards2/menu-data.yml` file entirely, then restart your server. Doing this will restore your in-game reward menu to its default settings.
+All values the /reward menu uses to generate the in-game GUI is stored in the `DailyRewards2/menu-data.yml` file. I highly recommend you do not modify this file manually as it is very easy to break. That being said, if you do break the `menu-data.yml` file or you simply wish to reset the menu to its default settings, you can delete the `DailyRewards2/menu-data.yml` file entirely, then restart your server. Doing this will restore your in-game reward menu to its default settings.
 
 ## How to Use the In-Game Menu Configuration
 To use the in-game menu configuration, you must have the `dr.admin` permission.
