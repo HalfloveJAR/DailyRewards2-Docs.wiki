@@ -5,6 +5,7 @@ The current commands you can use in Daily Rewards 2 include:
   * `/AdminReward setcooldown <length in ms> [player]` - Set your own cooldown or set the cooldown of the specified player.
   * `/AdminReward setstreak <number> [player]` - Set your own streak or the streak of the specified player.
   * `/AdminReward reload` - Reload the plugin config.yml, messages.yml, and in-game menu.
+  * `/AdminReward menuconfig` - Open an in-game menu which allows you to configure the size and layout of the /reward menu.
 
 ## Permissions
 Here are a list of permissions that are offered by the plugin.
