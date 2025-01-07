@@ -12,9 +12,18 @@ streak-grace-time: 43200000
 # Setting this to true will automatically open the reward menu when you join the server. Only if you can claim your next reward.
 open-menu-on-join: true
 
+# Setting this to true will send a reminder message to a player when logging in if they have new rewards available
+# The reminder message and sound can be configured in the messages.yml file under "new-reward-available".
+reward-reminder-on-join: false
+
 # Player's will need the following permission in order for the open-menu-on-join feature to work for them. Setting this to '' means
 # a permission is not required for open-menu-on-join to work.
 open-on-join-permission: ''
+
+# How often (in seconds) should the plugin check if connected players have any available rewards (Set to 0 to disable).
+# If there is a reward available for each player when this is checked, they will be sent a notification message
+# That can be configured in the messages.yml file under "new-reward-available".
+check-for-rewards-cycle: 300
 
 # If mysql is set to false, the plugin will store data locally as an H2 file. When MySQL is enabled, the plugin will use the configured
 # MySQL information below. Using invalid credentials will cause the plugin to disable itself.
@@ -29,11 +38,18 @@ mysql:
 # What display name colors and item materials should the different states of the GUI items have
 menu:
   title: "Daily Rewards"
+  sound: 'BLOCK_ENDER_CHEST_OPEN'
+  volume: 1.0
+  pitch: 2.0
   navigation-next:
+    name: '&eNext Page'
+    material: 'SPECTRAL_ARROW'
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
     pitch: 2.0
   navigation-back:
+    name: '&ePrevious Page'
+    material: 'ARROW'
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
     pitch: 0.0
