@@ -17,6 +17,8 @@ Once you have a Base64 value or texture URL, you can then use it within the plug
 5. In the console, or in-game with proper permissions, use the `/ar reload` command.
 After you have completed this, the next time you open the /rewards menu, you will see your custom skull texture being used.
 
+_Note: If you are using a texture URL (not Base64) and the skin is not applying to the skull, try to use the Base64 value instead. The texture URL might be invalid, but the plugin is unable to test for valid texture URLs._
+
 
 ### Video Walk-through
 [![Tutorial Video](https://img.youtube.com/vi/s4CHuNxKzIM/0.jpg)](https://www.youtube.com/watch?v=s4CHuNxKzIM)
