@@ -41,6 +41,12 @@ menu:
   sound: 'BLOCK_ENDER_CHEST_OPEN'
   volume: 1.0
   pitch: 2.0
+  filler:
+    name: '&r'
+    material: 'BLACK_STAINED_GLASS_PANE'
+    sound: 'BLOCK_ANVIL_LAND'
+    volume: 0.0
+    pitch: 2.0
   navigation-next:
     name: '&eNext Page'
     material: 'SPECTRAL_ARROW'
