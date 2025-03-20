@@ -1,5 +1,5 @@
 ## Using Custom Player Heads / Skull Textures
-Added in the 2.1.1 update, you can now use custom skull textures for any item/button within the rewards menu. Do do so, you will either need a Base64 string for the skin, or the direct Minecraft texture URL. The steps below will show you how to retrieve one of these options, and how to configure it within the plugin.
+Added in the 2.1.1 update, you can now use custom skull textures for any item/button within the rewards menu. To do so, you will either need a Base64 string for the skin, or the direct Minecraft texture URL. The steps below will show you how to retrieve one of these options, and how to configure it within the plugin.
 
 ## How to Get a Custom Skull Texture
 There are many websites that provide you with custom skull textures, or you can upload your own skin to the website to generate the Base64 or texture URL yourself. From my experience, the easiest / most convenient website to do this would on [minecraft-heads.com](https://minecraft-heads.com/).
