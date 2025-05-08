@@ -44,8 +44,8 @@ menu:
   filler:
     name: '&r'
     material: 'BLACK_STAINED_GLASS_PANE'
-    sound: 'BLOCK_ANVIL_LAND'
-    volume: 0.0
+    sound: 'BLOCK_NOTE_BLOCK_SNARE'
+    volume: 1.0
     pitch: 2.0
   navigation-next:
     name: '&eNext Page'
@@ -61,6 +61,10 @@ menu:
     pitch: 0.0
   profile:
     name: '&6&l%player% Info'
+    material: 'skull:%player%'
+    sound: 'BLOCK_NOTE_BLOCK_BIT'
+    volume: 1.0
+    pitch: 2.0
     lore:
       - '&f'
       - '&eTotal Days Claimed: &f%total_days_claimed%'
@@ -106,17 +110,20 @@ days:
   1:
     name: '&lDay 1'
     lore:
-      - '&7Basic Rewards'
-      - '&f- $500'
+      - '&7Basic Random Rewards'
+      - '&f- x8 Iron Ingots'
+      - '&f- x1 Diamond'
       - ''
       - '&6Premium Rewards'
       - '&f- x1 Emerald'
     rewards:
       default:
+        random: true
         permission: ''
         message: ''
         commands:
-          - 'eco give %player% 500'
+          - 'minecraft:give %player% iron_ingot 8'
+          - 'minecraft:give %player% diamond 1'
       premium:
         permission: 'dr.premium'
         message: '&eYou also earned a premium reward for being VIP'
@@ -125,17 +132,20 @@ days:
   2:
     name: '&lDay 2'
     lore:
-      - '&7Basic Rewards'
-      - '&f- $500'
+      - '&7Basic Random Rewards'
+      - '&f- x8 Iron Ingots'
+      - '&f- x1 Diamond'
       - ''
       - '&6Premium Rewards'
       - '&f- x1 Emerald'
     rewards:
       default:
+        random: true
         permission: ''
         message: ''
         commands:
-          - 'eco give %player% 500'
+          - 'minecraft:give %player% iron_ingot 8'
+          - 'minecraft:give %player% diamond 1'
   3:
     name: '&lDay 3'
     lore:
