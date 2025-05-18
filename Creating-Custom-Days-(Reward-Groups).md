@@ -1,3 +1,8 @@
+## Configuration Tips
+It isn't too difficult to configure custom days or rewards for your server, but you can get pretty detailed with it. I recommend you read more pages within this wiki to learn more about what you can do with Daily Rewards 2.
+
+**Remember! You can type `/ar reload` ingame or in the console to reload your configuration changes without needing to restart your server!**
+
 ## Adding a New Day
 1. Open your config.yml file and scroll down to the "days" section.
 ![](https://images.shockbyte.com/knowledgebase/2024-02-15_17-51-31_lUK7K36INw.png)
