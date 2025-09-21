@@ -35,6 +35,7 @@ placeholder:
     minutes: Minutes
     second: Second
     seconds: Seconds
+    never: Never
   reward-unavailable: '&eNext in &f%time_remaining%'
   reward-available: '&a&lReward Available!'
 ```
