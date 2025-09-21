@@ -25,6 +25,12 @@ open-on-join-permission: ''
 # That can be configured in the messages.yml file under "new-reward-available".
 check-for-rewards-cycle: 300
 
+# If multiple players share the same IP address, they will share cooldowns.
+# For example, if player 1 and 2 both have the same IP, if player 1 claims a reward, both players 1 and 2 will have that cooldown.
+# WARNING 1: If multiple people play different accounts in the same house, this will affect them.
+# WARNING 2: It is possible to bypass this feature by using some VPNs or Proxies.
+block-alternate-accounts: false
+
 # If mysql is set to false, the plugin will store data locally as an H2 file. When MySQL is enabled, the plugin will use the configured
 # MySQL information below. Using invalid credentials will cause the plugin to disable itself.
 mysql:
@@ -112,6 +118,7 @@ days:
     lore:
       - '&7Basic Random Rewards'
       - '&f- x8 Iron Ingots'
+      - '&fOR'
       - '&f- x1 Diamond'
       - ''
       - '&6Premium Rewards'
@@ -135,12 +142,9 @@ days:
       - '&7Basic Random Rewards'
       - '&f- x8 Iron Ingots'
       - '&f- x1 Diamond'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
-        random: true
+        random: false
         permission: ''
         message: ''
         commands:
@@ -151,9 +155,6 @@ days:
     lore:
       - '&7Basic Rewards'
       - '&f- $500'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
         permission: ''
@@ -165,9 +166,6 @@ days:
     lore:
       - '&7Basic Rewards'
       - '&f- $500'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
         permission: ''
@@ -179,9 +177,6 @@ days:
     lore:
       - '&7Basic Rewards'
       - '&f- $500'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
         permission: ''
@@ -193,9 +188,6 @@ days:
     lore:
       - '&7Basic Rewards'
       - '&f- $500'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
         permission: ''
@@ -207,9 +199,6 @@ days:
     lore:
       - '&7Basic Rewards'
       - '&f- $500'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
         permission: ''
@@ -221,9 +210,6 @@ days:
     lore:
       - '&7Basic Rewards'
       - '&f- $500'
-      - ''
-      - '&6Premium Rewards'
-      - '&f- x1 Emerald'
     rewards:
       default:
         permission: ''
