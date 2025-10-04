@@ -1,5 +1,6 @@
 The main configuration file is the config.yml file.
-```# Set to true to enable debug logging in the console. This is useful for troubleshooting.
+```
+# Set to true to enable debug logging in the console. This is useful for troubleshooting.
 debug-log: false
 
 # The length of one day cycle in milliseconds; For example, setting this to 86400000 (24 hours)
