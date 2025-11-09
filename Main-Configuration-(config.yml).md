@@ -44,6 +44,12 @@ mysql:
   username: 'admin'
   password: 'password'
   table-name: 'player_data'
+  # (in milliseconds) How long a connection lives. Set this lower than your
+  # database's wait_timeout to prevent "Connection has already been closed" errors.
+  max-lifetime: 270000
+  # (in milliseconds) How often to "ping" an idle connection to check if it's
+  # still alive. This prevents firewalls/networks from dropping the connection.
+  keepalive-time: 60000
 
 # What display name colors and item materials should the different states of the GUI items have
 menu:
