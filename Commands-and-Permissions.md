@@ -4,6 +4,7 @@ The current commands you can use in Daily Rewards 2 include:
 * `/AdminReward` - View the admin help menu - Requires the `dr.admin` permission.
   * `/AdminReward setcooldown <length in ms> [player]` - Set your own cooldown or set the cooldown of the specified player.
   * `/AdminReward setstreak <number> [player]` - Set your own streak or the streak of the specified player.
+  * `/AdminReward addgrace <number> <time unit> [player]` - Add more time to claim a player's next reward. Their grace will return to normal after they claim their next reward.
   * `/AdminReward reload` - Reload the plugin config.yml, messages.yml, and in-game menu.
   * `/AdminReward reload database` - First, closes the database connection and creates a new connection, then it will run a normal plugin reload.
   * `/AdminReward menuconfig` - Open an in-game menu which allows you to configure the size and layout of the /reward menu.
