@@ -57,27 +57,37 @@ menu:
   sound: 'BLOCK_ENDER_CHEST_OPEN'
   volume: 1.0
   pitch: 2.0
+
+  # CUSTOM MODEL DATA (Optional)
+  # You can now add 'custom_model_id: <number>' to any item below to use custom textures
+  # from your resource pack (Works with Oraxen, ItemsAdder, or vanilla packs).
+  # If you don't want to use a custom model, simply remove the line or set it to -1.
+
   filler:
     name: '&r'
     material: 'BLACK_STAINED_GLASS_PANE'
+    # custom_model_id: 10005
     sound: 'BLOCK_NOTE_BLOCK_SNARE'
     volume: 1.0
     pitch: 2.0
   navigation-next:
     name: '&eNext Page'
     material: 'SPECTRAL_ARROW'
+    # custom_model_id: 10006
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
     pitch: 2.0
   navigation-back:
     name: '&ePrevious Page'
     material: 'ARROW'
+    # custom_model_id: 10007
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
     pitch: 0.0
   profile:
     name: '&6&l%player% Info'
     material: 'skull:%player%'
+    # custom_model_id: 10008
     sound: 'BLOCK_NOTE_BLOCK_BIT'
     volume: 1.0
     pitch: 2.0
@@ -92,18 +102,21 @@ menu:
       - '&7'
   locked:
     material: 'FURNACE_MINECART'
+    # custom_model_id: 10001
     prefix: '&8'
     add_lore:
       - '&f'
       - '&8Locked.'
   claimed:
     material: 'MINECART'
+    # custom_model_id: 10002
     prefix: '&7'
     add_lore:
       - '&f'
       - '&8Claimed.'
   available:
     material: 'TNT_MINECART'
+    # custom_model_id: 10003
     prefix: '&a'
     add_lore:
       - '&f'
@@ -114,6 +127,7 @@ menu:
     pitch: 1.0
   next:
     material: 'CHEST_MINECART'
+    # custom_model_id: 10004
     prefix: '&e'
     add_lore:
       - '&f'
@@ -225,4 +239,5 @@ days:
         permission: ''
         message: ''
         commands:
-          - 'eco give %player% 500'```
+          - 'eco give %player% 500'
+```
