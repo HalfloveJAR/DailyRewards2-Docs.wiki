@@ -13,10 +13,10 @@ After downloading the resource pack you'd like to use, make sure you determine t
 After you have completed this, the next time you open the /rewards menu, the item you modified will have the custom model data ID applied to it. When you load a resource pack that has the item with the data ID you defined, it should now be displayed in the /rewards menu the way you configured it.
 
 Example usage:
-`  claimed:
+```  claimed:
     material: MINECART
     custom_model_id: 10001
     prefix: '&7'
     add_lore:
     - '&f'
-    - '&8Claimed.'`
+    - '&8Claimed.'```
