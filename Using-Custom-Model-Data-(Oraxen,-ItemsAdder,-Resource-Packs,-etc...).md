@@ -11,3 +11,12 @@ After downloading the resource pack you'd like to use, make sure you determine t
 4. Save the `config.yml` file when you're done making changes
 5. In the console, or in-game with proper permissions, use the `/ar reload` command.
 After you have completed this, the next time you open the /rewards menu, the item you modified will have the custom model data ID applied to it. When you load a resource pack that has the item with the data ID you defined, it should now be displayed in the /rewards menu the way you configured it.
+
+Example usage:
+`  claimed:
+    material: MINECART
+    custom_model_id: 10001
+    prefix: '&7'
+    add_lore:
+    - '&f'
+    - '&8Claimed.'`
