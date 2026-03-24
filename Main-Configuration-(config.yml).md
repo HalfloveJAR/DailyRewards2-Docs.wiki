@@ -103,6 +103,7 @@ menu:
   locked:
     material: 'FURNACE_MINECART'
     # custom_model_id: 10001
+    # enchanted: true
     prefix: '&8'
     add_lore:
       - '&f'
@@ -110,6 +111,7 @@ menu:
   claimed:
     material: 'MINECART'
     # custom_model_id: 10002
+    # enchanted: true
     prefix: '&7'
     add_lore:
       - '&f'
@@ -117,6 +119,7 @@ menu:
   available:
     material: 'TNT_MINECART'
     # custom_model_id: 10003
+    enchanted: true
     prefix: '&a'
     add_lore:
       - '&f'
@@ -128,6 +131,7 @@ menu:
   next:
     material: 'CHEST_MINECART'
     # custom_model_id: 10004
+    # enchanted: true
     prefix: '&e'
     add_lore:
       - '&f'
