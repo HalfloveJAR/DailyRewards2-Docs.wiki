@@ -1,3 +1,5 @@
+Before installing, make sure you ensure the version of the plugin you are installing is compatible with the version of Minecraft your server is running. You can find supported version information [here](https://github.com/HalfloveJAR/DailyRewards2-Docs/wiki/Supported-Versions).
+
 # For Spigot servers
 
 1. Purchase and download a copy of Daily Rewards 2
