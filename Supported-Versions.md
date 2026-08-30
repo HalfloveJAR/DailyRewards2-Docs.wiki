@@ -2,9 +2,10 @@ Daily Rewards 2 comes with two jar files in a zip file when downloaded. One jar 
 
 ## For Paper / Folia Servers
 
-If you are running a Paper, Paper fork, or Folia server, you should use the Paper version of Daily Rewards 2. The paper version of the plugin is built using the Paper 1.21.6 API, it may work with earlier versions, however, this is not guaranteed nor is it recommended. For older versions, you might want to consider using the Spigot build.
+If you are running a Paper, Paper fork, or Folia server, you should use the Paper version of Daily Rewards 2. The newest paper version(s) of the plugin is built using the Paper 26.1.2 API, it will likely not work with older versions since it is built using Java 25.
 
 **Versions Supported: 1.21.6 - 26.2**
+
 
 ## For Spigot Servers
 
