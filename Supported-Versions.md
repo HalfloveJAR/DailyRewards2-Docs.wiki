@@ -6,7 +6,7 @@ If you are running a Paper, Paper fork, or Folia server, you should use the Pape
 
 **The newest version of the plugin currently supports Paper 26.1.2 or newer**
 
-For older versions of Minecraft, I recommend using _v2.1.13_ or the latest working version of the plugin you can find [here](https://www.spigotmc.org/resources/daily-rewards-2.115112/history).
+For older versions of Minecraft, I recommend using _v2.1.12_ or the latest working version of the plugin you can find [here](https://www.spigotmc.org/resources/daily-rewards-2.115112/history).
 
 ## For Spigot Servers
 
@@ -14,4 +14,4 @@ If you are running a basic Spigot server, I recommend you should swap to Paper o
 
 **The newest version of the plugin currently supports Spigot 26.1 or newer**
 
-For older versions of Minecraft, I recommend using _v2.1.13_ or the latest working version of the plugin you can find [here](https://www.spigotmc.org/resources/daily-rewards-2.115112/history).
+For older versions of Minecraft, I recommend using _v2.1.12_ or the latest working version of the plugin you can find [here](https://www.spigotmc.org/resources/daily-rewards-2.115112/history).
