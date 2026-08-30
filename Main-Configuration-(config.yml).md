@@ -3,6 +3,19 @@ The main configuration file is the config.yml file.
 # Set to true to enable debug logging in the console. This is useful for troubleshooting.
 debug-log: false
 
+# Should the plugin refresh rewards for players using a cooldown or at a specific time of the day?
+# Valid options are "cooldown" or "time"
+claim-mode: "cooldown"
+
+### Used only when claim-mode = "time"
+# What time of the day should rewards refresh for everyone?
+fixed-time-reset:
+  hour: 0        # 0-23
+  minute: 0      # 0-59
+  timezone: "UTC"
+
+
+### Used only when claim-mode = "cooldown"
 # The length of one day cycle in milliseconds; For example, setting this to 86400000 (24 hours)
 # means that there will be a new reward available every 24 hours and players will have
 # 24 hours after a reward becomes available to claim it before they lose their streak
@@ -51,6 +64,13 @@ mysql:
   # still alive. This prevents firewalls/networks from dropping the connection.
   keepalive-time: 60000
 
+reward-settings:
+  # How many ticks should we wait between each command being sent
+  delay: 4
+  sound: 'UI_HUD_BUBBLE_POP'
+  volume: 1.0
+  pitch: 2.0
+
 # What display name colors and item materials should the different states of the GUI items have
 menu:
   title: "Daily Rewards"
@@ -67,6 +87,7 @@ menu:
     name: '&r'
     material: 'BLACK_STAINED_GLASS_PANE'
     # custom_model_id: 10005
+    # enchanted: true
     sound: 'BLOCK_NOTE_BLOCK_SNARE'
     volume: 1.0
     pitch: 2.0
@@ -74,6 +95,7 @@ menu:
     name: '&eNext Page'
     material: 'SPECTRAL_ARROW'
     # custom_model_id: 10006
+    # enchanted: true
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
     pitch: 2.0
@@ -81,6 +103,7 @@ menu:
     name: '&ePrevious Page'
     material: 'ARROW'
     # custom_model_id: 10007
+    # enchanted: true
     sound: 'ENTITY_BAT_TAKEOFF'
     volume: 1.0
     pitch: 0.0
@@ -88,6 +111,7 @@ menu:
     name: '&6&l%player% Info'
     material: 'skull:%player%'
     # custom_model_id: 10008
+    # enchanted: true
     sound: 'BLOCK_NOTE_BLOCK_BIT'
     volume: 1.0
     pitch: 2.0
